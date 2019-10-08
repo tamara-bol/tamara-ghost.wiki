@@ -13,5 +13,5 @@ Story type:            Branch name:
 
 * After finishing work on separate story branch, push changes to remote, and then make pull request from development to that branch (also add someone who should make a review in Reviewers and Assignees).
 
-*When you start to work on a new story, make sure that you first should checkout development branch, than make new on (derived from development)
+* When you start to work on a new story, make sure that you first should checkout development branch, than make new on (derived from development)
 

@@ -11,5 +11,7 @@ For every story there is a separate branch, called by convention depending of st
 
 * After finishing work on separate story branch, push changes to remote, and then make pull request from development to that branch (also add someone who should make a review in Reviewers and Assignees).
 
-* When you start to work on a new story, make sure that you first should checkout development branch, than make new on e(derived from development)
+* When you start to work on a new story, make sure that you first should checkout development branch, than make new one(derived from development)
+
+* After you get the approval from reviewer, merge development with story branch, and then delete story branch both in local and remote repository
 

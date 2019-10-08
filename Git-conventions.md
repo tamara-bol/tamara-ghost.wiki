@@ -1,10 +1,10 @@
-For every story there is a separate branch, called by convention:
+For every story there is a separate branch, called by convention depending of story type:
 
 Story type:            Branch name:
 
- bug                    bugfix/some-sort-story-description-12345
- feature                feature/some-sort-story-description-12345
- chore                  chore/some-sort-story-description-12345
+ bug: bugfix/some-sort-story-description-12345
+ feature: feature/some-sort-story-description-12345
+ chore: chore/some-sort-story-description-12345
 
 * Each of them are derived from development branch.
 * Every meaningful part of the story(task) should be committed separately with appropriate message, formated by convention:
